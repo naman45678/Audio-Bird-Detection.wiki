@@ -1,4 +1,4 @@
- What is pytorch?
+##  What is pytorch?
 
 PyTorch is a small part of a computer software which is based on Torch library. It is a Deep Learning framework introduced by Facebook. PyTorch is a Machine Learning Library for Python programming language which is used for applications such as Natural Language Processing.
 
@@ -16,11 +16,11 @@ PyTorch was developed to provide high flexibility and speed during implementing 
 
 
 
-****** Why use PyTorch?******
-***
+##  Why use PyTorch?
 
 
- What is special in PyTorch which makes it special to build Deep learning model. PyTorch is a dynamic library. Dynamic library means a flexible library, and you can use that library as per your requirements and changes. At present in Kaggle competition, it is continuously used by finishers.
+
+PyTorch is a dynamic library. Dynamic library means a flexible library, and you can use that library as per your requirements and changes. At present in Kaggle competition, it is continuously used by finishers.
 
 There are so many features which makes deep learning scientist to use it in making Deep learning model.
 
